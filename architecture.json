@@ -1,0 +1,77 @@
+{
+  "book_id": "renaissance-italian-confessional-tradition-innovation",
+  "title": "The Instrument and the Chasm",
+  "tagline": "A young artist turned anatomist in Renaissance Florence dissects the body to understand the soul, navigating a perilous chasm between sacred tradition and forbidden innovation.",
+  "target_words": 69808,
+  "actual_words": 69808,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Body as Text",
+    "Sacrilege and Revelation",
+    "Grief as a Catalyst for Knowledge",
+    "The Artist in an Age of Dissection"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Un-sweated Handle",
+      "words": 5817
+    },
+    {
+      "ch": 2,
+      "title": "A Violation of Sacred Order",
+      "words": 5817
+    },
+    {
+      "ch": 3,
+      "title": "The Stiletto in the Dark",
+      "words": 5817
+    },
+    {
+      "ch": 4,
+      "title": "A City Built on Catacombs",
+      "words": 5817
+    },
+    {
+      "ch": 5,
+      "title": "The Tuning Fork in the Bone",
+      "words": 5817
+    },
+    {
+      "ch": 6,
+      "title": "A Beacon for Predators",
+      "words": 5817
+    },
+    {
+      "ch": 7,
+      "title": "The Myth of the Scriptorium",
+      "words": 5817
+    },
+    {
+      "ch": 8,
+      "title": "The Instrument and the Chasm",
+      "words": 5817
+    },
+    {
+      "ch": 9,
+      "title": "The Scar of a Scream",
+      "words": 5817
+    },
+    {
+      "ch": 10,
+      "title": "To Un-stitch the World",
+      "words": 5817
+    },
+    {
+      "ch": 11,
+      "title": "The Bell That Fell",
+      "words": 5817
+    },
+    {
+      "ch": 12,
+      "title": "The Ink in the Bones",
+      "words": 5817
+    }
+  ]
+}
